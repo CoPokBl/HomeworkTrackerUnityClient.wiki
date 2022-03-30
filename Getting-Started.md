@@ -1,5 +1,3 @@
-# Getting Started
-
 To get a copy of the client to run you can head over to [the releases page on GitHub](https://github.com/CoPokBl/HomeworkTrackerUnityClient/releases) and download the latest release.
 
 ## Linux
@@ -10,4 +8,7 @@ This will place the output files in a directory named "Linux", we encourage you 
 ## Windows
 Extract the ZIP it is distributed in by right-clicking it in file explorer and clicking "extract", navigate to the directory it created and find the file "HomeworkTrackerClient.exe", double click this file to run the application.
 
-_The information regarding windows may not be entirely accurate or specific due to me not having a windows install to test on_
+_The information regarding windows may not be entirely accurate or specific due to me not having a Windows install to test on_
+
+## Mac OS
+We don't distribute Mac builds yet so you will have to build it yourself by opening it in unity
